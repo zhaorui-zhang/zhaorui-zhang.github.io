@@ -113,6 +113,8 @@ Academic Employment Experiences:
 
 <!-- <script src="https://statable.com/js/q6651bedcc/t/mw.js" data-id="3203188" data-period="90d" data-outer-radius="16"></script> -->
 
+<script type='text/javascript' id='mapmyvisitors' src='https://mapmyvisitors.com/map.js?cl=ffffff&w=300&t=n&d=iztQ_YGzDQbCYwpqqtK4kV-2sIMDfefzi3-lrmUpqPg&co=2d78ad&cmo=3acc3a&cmn=ff5353&ct=ffffff'></script>
+
 <div
   id="visitor-map-container"
   role="link"
